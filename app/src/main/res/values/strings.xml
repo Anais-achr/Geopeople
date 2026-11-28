@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Geopeople</string>
+
+    <string name="proximity_channel_foreground_name">Suivi de proximité</string>
+    <string name="proximity_channel_foreground_desc">Indique que GeoPeople recherche des cartes à proximité</string>
+    <string name="proximity_channel_alerts_name">Cartes à proximité</string>
+    <string name="proximity_channel_alerts_desc">Alerte quand une carte est à moins de 200 m</string>
+
+    <string name="proximity_foreground_title">GeoPeople</string>
+    <string name="proximity_foreground_text">Recherche de cartes à proximité…</string>
+    <string name="proximity_foreground_waiting_gps">En attente du GPS…</string>
+    <string name="proximity_foreground_no_cards">Aucune carte chargée</string>
+    <string name="proximity_foreground_need_notif_permission">Autorisez les notifications pour les alertes</string>
+    <string name="proximity_foreground_far">Plus proche : %1$s (~%2$d m)</string>
+    <string name="proximity_foreground_near">Proche : %1$s (~%2$d m)</string>
+
+    <string name="proximity_alert_title">Carte à proximité !</string>
+    <string name="proximity_alert_text">%1$s est à environ %2$d m</string>
+</resources>

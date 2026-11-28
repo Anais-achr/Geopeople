@@ -1,0 +1,28 @@
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Gradle / Kotlin
+.gradle/
+**/.gradle/
+**/.gradle-user-home/
+**/.kotlin/
+**/build/
+
+# Base H2 locale (generee au demarrage)
+api/data/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+
+# Raw datasets (too large for Git)
+db/people-places.jsonl
+db/*.zst
+
+# Python cache
+__pycache__/
+*.pyc
